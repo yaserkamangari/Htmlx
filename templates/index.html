@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+{% block body %}
+    <h1>افزودن آیتم</h1>
+
+    <form hx-post="/add" hx-target="#item-list" hx-swap="innerHTML">
+        <input type="text" name="fname" placeholder="نام" required>
+        <input type="text" name="lname" placeholder="نام خانوادگی" required>
+        <input type="text" name="tel" placeholder="شماره تماس" required>
+        <button type="submit">افزودن</button>
+    </form>
+
+    <h2>لیست آیتم‌ها</h2>
+    <ul id="item-list">
+        {% include "_item_list.html" %}
+    </ul>
+
+{% endblock %}

@@ -1,0 +1,12 @@
+{% for item in items %}
+    <li id="item-{{ item.id }}">
+        {{ item.fname }}  |  
+        {{ item.lname }}  |  
+        {{ item.tel }}  |  
+
+        <button hx-get="/edit/{{ item.id }}" hx-target="#item-{{ item.id }}" hx-swap="outerHTML">ویرایش</button>
+        <button hx-post="/delete/{{ item.id }}" hx-target="#item-list" hx-swap="innerHTML">حذف</button>
+    </li>
+{% endfor %}
+
+

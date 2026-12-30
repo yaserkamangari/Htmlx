@@ -1,0 +1,7 @@
+<form hx-post="/update/{{ item.id }}" hx-target="#item-list" hx-swap="innerHTML">
+    <input type="text" name="fname" value="{{ item.fname }}" required>
+    <input type="text" name="lname" value="{{ item.lname }}" required>
+    <input type="text" name="tel" value="{{ item.tel }}" required>
+    <button type="submit">ذخیره</button>
+</form>
+
